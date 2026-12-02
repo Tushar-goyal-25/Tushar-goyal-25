@@ -15,6 +15,13 @@
 
 - check out my website https://tushargoyal.com
 
+### 💼 Work account
+Most of my professional work is in private repos on [@TusharGoyal-Aspect](https://github.com/TusharGoyal-Aspect).
+
+<!-- Uncomment once the self-hosted stats card is deployed on Vercel:
+![Work stats](https://YOUR-APP.vercel.app/api?username=TusharGoyal-Aspect&count_private=true&show_icons=true&include_all_commits=true)
+-->
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/tushar goyal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tushar goyal" height="30" width="40" /></a>
